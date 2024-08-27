@@ -11,3 +11,6 @@ nivel de habilidade de cada membro com base em: 1(não sei nada) 2(conhecimento 
 Enrico P. Candido: 3
 Lucas Matheus: 3
 Felipe Atílio: 3
+
+Cronograma:
+
